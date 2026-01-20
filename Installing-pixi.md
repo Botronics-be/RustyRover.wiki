@@ -1,3 +1,3 @@
-# Installinge Pixi
+# Installing Pixi
 
 **TODO**
