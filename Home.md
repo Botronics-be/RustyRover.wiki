@@ -1,4 +1,4 @@
-:wave: Welcome to the RustyRover wiki!
+:wave: Welcome to the RustyRover :crab: :turtle: wiki!
 
 # Prerequisites
 
