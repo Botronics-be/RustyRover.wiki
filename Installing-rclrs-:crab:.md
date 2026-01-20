@@ -1,0 +1,43 @@
+:information_source: More info available at the [ros2_rust](https://github.com/ros2-rust/ros2_rust/tree/main) source repo.
+
+## Pixi dependencies install
+
+:exclamation: Make sur you first followed the steps in the [installing pixi](https://github.com/Botronics-be/RustyRover/wiki/Installing-pixi) page :exclamation: 
+
+First, you need to install all the dependencies required to build rclrs. Those dependencies contain:
+
+* The basic **ROS2 Distro**
+* **Colcon**, **colcon-cargo** and **colcon-ros-cargo** to be able to build classical and rust ROS2 packages
+* **rust-src** and **rust**, which might make sense to build a rust client library
+* **vcstool** to import the rclrs repos
+
+In order to install the corresponding environment, use the following commands:
+
+```
+cd rclrs_install_ws
+pixi install
+pixi shell
+```
+
+## Cloning the ros2 rust repository
+
+We will build the ros2 rust repository from its source repo:
+
+```
+mkdir src
+git clone https://github.com/ros2-rust/ros2_rust.git src/ros2_rust
+```
+
+Once cloned, we need to import the required repos for ros2_rust:
+
+```
+vcs import src < src/ros2_rust/ros2_rust_humble.repos
+```
+
+## Building ROS2 Rust
+
+Now that everything is setup, we can build the library:
+
+```
+pixi run build
+```
