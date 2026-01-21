@@ -41,3 +41,12 @@ Now that everything is setup, we can build the library:
 ```
 pixi run build
 ```
+
+## Testing the installation
+
+Now that everything is built, one should be able to source our install and use rclrs in our main workspace (ie: rusty_rover_ws). To verifiy this. We can first move into our workspace source the installation of rclrs.
+
+```
+source install/setup.bash
+cd ../rusty_
+```
