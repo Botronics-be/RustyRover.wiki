@@ -21,11 +21,11 @@ pixi shell
 
 ## Cloning the ros2 rust repository
 
-We will build the ros2 rust repository from its source repo (we use the tag v0.7.0) :
+We will build the ros2 rust repository from its source repo (we use the tag v0.6.0) :
 
 ```
 mkdir src
-git clone -b v0.7.0 https://github.com/ros2-rust/ros2_rust.git src/ros2_rust
+git clone -b v0.6.0 https://github.com/ros2-rust/ros2_rust.git src/ros2_rust
 ```
 
 Once cloned, we need to import the required repos for ros2_rust:
