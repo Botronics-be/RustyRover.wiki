@@ -25,7 +25,7 @@ We will build the ros2 rust repository from its source repo:
 
 ```
 mkdir src
-git clone https://github.com/ros2-rust/ros2_rust.git src/ros2_rust
+git clone -b v0.7.0 https://github.com/ros2-rust/ros2_rust.git src/ros2_rust
 ```
 
 Once cloned, we need to import the required repos for ros2_rust:
