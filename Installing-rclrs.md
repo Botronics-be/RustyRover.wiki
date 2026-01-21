@@ -47,6 +47,7 @@ pixi run build
 Now that everything is built, one should be able to source our install and use rclrs in our main workspace (ie: rusty_rover_ws). To verifiy this. We can first move into our workspace open a pixi shell and then source the installation of rclrs.
 
 ```
+exit  #exit pixi shell
 cd ../rusty_rover_ws
 pixi shell
 source ../rclrs_install_ws/install/setup.sh
