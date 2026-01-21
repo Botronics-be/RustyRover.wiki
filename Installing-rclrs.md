@@ -51,3 +51,9 @@ cd ../rusty_rover_ws
 pixi shell
 source ../rclrs_install_ws/install/setup.sh
 ```
+We can now test our installation by running the minimal_publisher & minimal_subscriber nodes coming from the examples_rclrs_minimal_pub_sub package.
+
+```
+ros2 run examples_rclrs_minimal_pub_sub minimal_publisher # On a first terminal
+ros2 run examples_rclrs_minimal_pub_sub minimal_subscriber # On the 2nd terminal, do not forget to source the /rclrs_install_ws/install/setup.sh folder before !
+```
