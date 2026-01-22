@@ -1,3 +1,5 @@
+Rclrs is the Rust :crab: client for ROS2. It should be included in the 2026 release of ROS2 (Lyrical Luth). Since it is not yet the case, we need to build rclrs from its source repository.
+
 :information_source: More info available at the [ros2_rust](https://github.com/ros2-rust/ros2_rust/tree/main) source repo.
 
 ## Pixi dependencies install
