@@ -2,7 +2,7 @@
 
 ## Pixi dependencies install
 
-:exclamation: Make sur you first followed the steps in the [installing pixi](https://github.com/Botronics-be/RustyRover/wiki/Installing-pixi) page :exclamation: 
+:exclamation: Make sure you first installed Pixi on your system. If not, follow [these](https://pixi.prefix.dev/latest/installation/) steps :exclamation: 
 
 First, you need to install all the dependencies required to build rclrs. Those dependencies contain:
 
