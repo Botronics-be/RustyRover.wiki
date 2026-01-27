@@ -7,3 +7,9 @@
 # Prerequisites
 
 :gear: [Installing rclrs](https://github.com/Botronics-be/RustyRover/wiki/Installing-rclrs)
+
+# Workspaces
+
+:gear: [ratatui_teleoperator](https://github.com/Botronics-be/RustyRover/wiki/Installing-rclrs)
+:gear: [rclrs_install_ws](https://github.com/Botronics-be/RustyRover/wiki/Installing-rclrs)
+:gear: [rusty_rover_ws](https://github.com/Botronics-be/RustyRover/wiki/Installing-rclrs)
