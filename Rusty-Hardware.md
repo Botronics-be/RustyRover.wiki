@@ -11,8 +11,9 @@
 | **Caster ball** | 1 | $6.30 | Amazon | 1-inch diameter |
 | **Battery** | 1 | $15.99 | Amazon | 2x 5V/3A output, 10,000mAh |
 | **USB cable pack** | 1 | $6.99 | Amazon | Type A to Micro, right angle |
-| **Chassis** | 1 | -- | [STL Folder](./STL/) | Download and 3D print |
-| **Camera Mount** | 1 | -- | [STL Folder](./STL/) | Download and 3D print |
+| **Chassis** | 1 | -- | [[stl/chassis raspi]] | Download and 3D print |
+| **Caster base** | 1 | -- | [[stl/caster_base_60mm]] | Download and 3D print |
+| **Camera Mount** | 1 | -- | [[stl/camera_mount]] | Download and 3D print |
 
 ---
 
