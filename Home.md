@@ -7,6 +7,7 @@
 # Prerequisites
 
 :gear: [Installing rclrs](https://github.com/Botronics-be/RustyRover/wiki/Installing-rclrs)
+:gear: [Hardware setup](https://github.com/Botronics-be/RustyRover/wiki/Installing-rclrs)
 
 # Workspaces
 The repo is divided in three workspaces: 
