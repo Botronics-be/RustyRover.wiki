@@ -11,8 +11,8 @@
 | **Caster ball** | 1 | $6.30 | Amazon | 1-inch diameter |
 | **Battery** | 1 | $15.99 | Amazon | 2x 5V/3A output, 10,000mAh |
 | **USB cable pack** | 1 | $6.99 | Amazon | Type A to Micro, right angle |
-| **Chassis** | 1 | -- | STL file | See 3D printing section |
-| **Camera Mount** | 1 | -- | STL file | See 3D printing section |
+| **Chassis** | 1 | -- | [STL Folder](./STL/) | Download and 3D print |
+| **Camera Mount** | 1 | -- | [STL Folder](./STL/) | Download and 3D print |
 
 ---
 
