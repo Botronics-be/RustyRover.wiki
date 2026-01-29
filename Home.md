@@ -16,7 +16,7 @@ This repository is divided in three separate folders, each having a different pu
 
 ### Ratatui remote control
 
-Using the [Ratatui](https://ratatui.rs/), it implements a TUI (Terminal User Interface) on top of a [BlueR](https://github.com/bluez/bluer) BLE (Bluetooth Low Energy) client. Click [here](https://github.com/Botronics-be/RustyRover/wiki/Ratatui-TUI-tutorial) to see the tutorial on how to use the TUI and [here](https://github.com/Botronics-be/RustyRover/wiki/Ratatui-technical-explanation) for a technical explanation.
+Using the [Ratatui](https://ratatui.rs/) tool, it implements a TUI (Terminal User Interface) on top of a [BlueR](https://github.com/bluez/bluer) BLE (Bluetooth Low Energy) client. Click [here](https://github.com/Botronics-be/RustyRover/wiki/Ratatui-TUI-tutorial) to see the tutorial on how to use the TUI and [here](https://github.com/Botronics-be/RustyRover/wiki/Ratatui-technical-explanation) for a technical explanation.
 
 ### rclrs installation workspace
 
