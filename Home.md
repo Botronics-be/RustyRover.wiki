@@ -4,43 +4,29 @@
 
 :wave: Welcome to the RustyRover wiki! :crab: :turtle:
 
-# Prerequisites
+This repository is divided in three separate folders, each having a different purpose:
 
-:gear: [Installing rclrs](https://github.com/Botronics-be/RustyRover/wiki/Installing-rclrs)
-
-
-:gear: [Hardware setup](https://github.com/Botronics-be/RustyRover/wiki/Rusty-Hardware)
-
-# Workspaces
 The repo is divided in three workspaces: 
 
 
-:gear: [ratatui_teleoperator](https://github.com/Botronics-be/RustyRover/wiki/ratatui_teleoperator)
+### Ratatui remote control
 
-:gear: [rclrs_install_ws](https://github.com/Botronics-be/RustyRover/wiki/Installing-rclrs)
+Using the [Ratatui](https://ratatui.rs/), it implements a TUI (Terminal User Interface) on top of a [BlueR](https://github.com/bluez/bluer) BLE (Bluetooth Low Energy) client. Click [here](https://github.com/Botronics-be/RustyRover/wiki/Ratatui-TUI-tutorial) to see the tutorial on how to use the TUI and [here](https://github.com/Botronics-be/RustyRover/wiki/Ratatui-technical-explanation) for a technical explanation.
 
-:gear: [rusty_rover_ws](https://github.com/Botronics-be/RustyRover/wiki/Installing-rclrs)
+### rclrs installation workspace
 
-### Repository Structure
-```text
-.
-├── rclrs_install_ws
-│   ├── pixi.lock
-│   ├── pixi.toml
-│   └── src
-│       ├── ros2
-│       ├── ros2-rust
-│       └── ros2_rust
-├── rusty_rover_ws
-│   ├── base.sh
-│   ├── pixi.lock
-│   ├── pixi.toml
-│   └── src
-│       ├── rusty_ble_server
-│       ├── rusty_bringup
-│       ├── rusty_control
-│       ├── rusty_description
-│       ├── rusty_gz
-│       └── rusty_rviz
-├── LICENSE
-└── README.md
+Considering that (as of January 2026) rclrs isn't deployed in any ROS2 Distro, the less tedious way to install the client is to build it in its own workspace, and then source it the main rover workspace.
+
+### Rusty rover source workspace
+
+This folder contains all the source code to run the RustyRover robot. This is, of course, the central workspace of this repository.
+
+# Building and trying out the project
+
+### Prerequisites
+
+:gear: [Hardware setup](https://github.com/Botronics-be/RustyRover/wiki/Rusty-Hardware)
+
+:gear: [Installing rclrs](https://github.com/Botronics-be/RustyRover/wiki/Installing-rclrs)
+
+### Workspaces
