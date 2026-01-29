@@ -4,7 +4,7 @@
 
 :wave: Welcome to the RustyRover wiki! :crab: :turtle:
 
-Would you like to build your first diff drive rover running mainly built in Rust _(yeah we were not able to build it solely in rust ...)_. It aims at exploring the [rclrs](https://github.com/ros2-rust/ros2_rust/tree/main) Rust Ros2 client library. It is a great starting point to start learning rust or dive in how you can build ROS2 project with rust. We made sure to explore all the main tools you wait from a ROS2 client : 
+Would you like to build your first diff drive rover running mainly built in Rust _(yeah we were not able to build it solely in rust ...)_. It aims at exploring the [rclrs](https://github.com/ros2-rust/ros2_rust/tree/main) Rust Ros2 client library together with the [Pixi](https://pixi.prefix.dev/latest/) package management system. It is a great starting point to start learning rust or dive in how you can build ROS2 project with rust. We made sure to explore all the main tools you wait from a ROS2 client : 
 
 * __Service client/server__: For the camera snapshot.
 * __Action client/server__: For the spinner.
