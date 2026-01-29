@@ -3,12 +3,11 @@
 ### Core Components
 | Part | Quantity | Cost | URL | Notes |
 | :--- | :---: | :---: | :--- | :--- |
-| **Raspberry Pi 4** | 1 | $99.00 | [Raspberry](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/)|4/8 Gb RAM |
-| **Micro SD card** | 1 | $13.99 | Amazon | 64GB |
-| **Power supply** | 1 | $7.50 | Adafruit | Micro USB, 5V, 2.5A |
-| **Motor** | 2 | $5.90 | Adafruit, Amazon(1), Amazon(2) | "TT" form factor |
-| **Motor Driver** | 1 | $19.95 | Adafruit, Amazon | |
-| **Caster ball** | 1 | $6.30 | Amazon | 1-inch diameter |
+| **Raspberry Pi 4** | 1 | $60-90 | [Raspberry](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/)|4/8 Gb RAM |
+| **Micro SD card** | 1 | $11.99 | [Amazon](https://www.amazon.com/SanDisk-Ultra%C2%AE-microSDHC-120MB-Class/dp/B08L5HMJVW/ref=sr_1_3?crid=N2270VVEPXI&dib=eyJ2IjoiMSJ9.h1R6SfwpTpAT421eU83z6TtkEBLnT7_BHWwIdn8YImo-veBofWqNeFmDemXfzkTXJ9BofXccmtev88mGMww3mpm9jPao87AdQ5d4HXXE57lPIcNZUpYnZS6z1ns4lGQK6PPQVRdttFcGuKUMnTvl534OrQP1IXMLFrh2L5FWu6A8RdsiNkBgVTP0Jc_bwI65ITVQa_Yzm3q6QQlOEQ2UVrGpyQUBdPCsK_8XmOkJVrg.rJL-8kbJpTPoFJqWZoj8DMKyPRI6O07WCayDlmAAMlQ&dib_tag=se&keywords=micro%2Bsd%2Bcard%2B32gb%2Bram&qid=1769697975&sprefix=micro%2Bsd%2Bcard%2B32gb%2Bram%2Caps%2C214&sr=8-3&th=1) | 32GB |
+| **Motor** | 2 | $5.90 | [Adafruit](https://www.adafruit.com/product/3777) | "TT" form factor |
+| **Motor Driver** | 1 | $19.95 | [Adafruit](https://www.adafruit.com/product/2927) | |
+| **Caster ball** | 1 | $6.30 | [Amazon](https://www.amazon.com/Inch-Delrin-Plastic-Bearings-G1-10/dp/B01N9FW1LX/ref=sr_1_4?crid=37WALWU85JEVU&dib=eyJ2IjoiMSJ9.cCNHubWGZ6iGm-SCuph7wUqgr3r5ELBUNB64MWDujk0JGMK7bNjWTjxi4UNDYuan5WlpKOmmRQVQlW9krqr_KJZllNfsowVVjGB_C4No9XexAJWiTeXuKIvi5J68fjVOapcpYpnvAR3a4xRTqhgqQw5YytNarQ4k03eil6E5Z9wo3_7uh6M5mbDUhfgDxPP8Md1MaeP5MfKUyY_L1INJJ45i-TUaFNEL_YWhXT3IB6ZYmiDAlnWiWWLxxYvkoGsDgANMihoq5kOWkJKwg-ibWQr9QPD3Ec3rKh1ce6PH3Uc.oTBfm4lsmaCfyINrkjAHW4zTVXhj5BnRne3WXzsH1Zc&dib_tag=se&keywords=1%2Binch%2Bball%2Bplastic&qid=1769700520&sprefix=1%2Binch%2Bball%2Bplast%2Caps%2C220&sr=8-4&th=1) | 1-inch diameter |
 | **Battery** | 1 | $15.99 | Amazon | 2x 5V/3A output, 10,000mAh |
 | **USB cable pack** | 1 | $6.99 | Amazon | Type A to Micro, right angle |
 | **Chassis** | 1 | -- | [[.wiki/stl/chassis raspi]] | Download and 3D print |
