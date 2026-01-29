@@ -3,7 +3,7 @@
 ### Core Components
 | Part | Quantity | Cost | URL | Notes |
 | :--- | :---: | :---: | :--- | :--- |
-| **Raspberry Pi 4** | 1 | $99.00 | [Raspberry](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/)| |
+| **Raspberry Pi 4** | 1 | $99.00 | [Raspberry](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/)|4/8 Gb RAM |
 | **Micro SD card** | 1 | $13.99 | Amazon | 64GB |
 | **Power supply** | 1 | $7.50 | Adafruit | Micro USB, 5V, 2.5A |
 | **Motor** | 2 | $5.90 | Adafruit, Amazon(1), Amazon(2) | "TT" form factor |
