@@ -3,7 +3,7 @@
 So you're already a ROS2 pro, alright ? You just came here to learn a bit about ros2-rust ? Ok ... No problem, let's show you how to create every basic tools you need to create nodes in ros2-rust
 
 > [!WARNING]
-> This is not the official documentation, check [here](https://github.com/ros2-rust/ros2_rust/blob/main/docs/writing-your-first-rclrs-node.md) for basic ros2 rust tutorials
+> This is not the official documentation, check [here](https://github.com/ros2-rust/ros2_rust/blob/main/docs/writing-your-first-rclrs-node.md) for basic ros2 rust tutorials. More examples, supported by the creators of rclrs, are available [here](https://github.com/ros2-rust/examples)
 
 ## :brain: What you'll learn
 
