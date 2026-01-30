@@ -182,7 +182,7 @@ If it is ok, then let's initialize our result and the feedback sequence, notify 
 
 We will use two threads for this action. The first one is the one actually executing the process, the second one is giving the feedback and listening for cancel request from the client. In order to join the two, we instanciate an `unbounded_channel()`, basically a stream of data.
 
-```
+```rust
     let (sender, mut receiver) = unbounded_channel();
 
     // Execution thread computing the actual Fibonacci sequence
