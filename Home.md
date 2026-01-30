@@ -32,7 +32,7 @@ The project can be built using two laptops (one for the remote and one for the s
 
 ### Hardware :hammer: 
 
-:gear: [Hardware setup](https://github.com/Botronics-be/RustyRover/wiki/Rusty-Hardware)
+:gear: [Buying the components](https://github.com/Botronics-be/RustyRover/wiki/Rusty-Hardware)
 
 ### Software :computer: 
 
