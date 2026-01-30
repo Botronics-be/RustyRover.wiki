@@ -49,3 +49,82 @@ Whenever you work on this project, you must ensure you are inside the Pixi envir
 ```bash
 cd RustyRover
 pixi shell
+```
+
+This ensures that `cargo`, `colcon`, and `ros2` commands are available and are the correct versions.
+
+---
+
+## 🚀 How to Extend the Project
+
+So, you want to add a new feature? Maybe a LIDAR node or a new sensor driver? Here is how to add a new package to the **RustyRover** ecosystem.
+
+### Step 1: Enter the Main Workspace
+
+Move to the source folder of the robot's workspace:
+
+```bash
+cd rusty_rover_ws/src
+```
+
+### Step 2: Create a New Package
+
+Since we are doing Rust, we use `cargo` to initialize the package, but we structure it so `colcon` can find it.
+
+```bash
+# Replace 'my_new_feature' with your package name
+cargo new my_new_feature
+```
+
+### Step 3: Configure Dependencies
+
+This is the tricky part! To make your new Rust crate a "ROS 2 Node," you need to tell it where to find `rclrs`.
+
+Open `rusty_rover_ws/src/my_new_feature/Cargo.toml` and add:
+
+```toml
+[dependencies]
+rclrs = "*" 
+serde = { version = "1.0", features = ["derive"] } # Often needed for messages
+```
+
+> [!NOTE]
+> We use `rclrs = "*"` because we rely on the `rclrs_install_ws` being sourced in the background. The build system will find the library in the underlay workspace.
+
+### Step 4: The Build Cycle
+
+To test your new package, you need to go back to the workspace root and build using `colcon`.
+
+**⚠️ Crucial Sourcing Order:**
+
+1.  **Source the Foundation:** You must source the `rclrs` setup file first.
+2.  **Build your Workspace:**
+
+```bash
+# Inside rusty_rover_ws/
+colcon build --packages-select my_new_feature
+```
+
+3.  **Source your Workspace:**
+```bash
+source install/setup.bash
+```
+
+---
+
+## 🔄 The Development Lifecycle
+
+When extending RustyRover, your loop will look like this:
+
+1.  **Code** inside `rusty_rover_ws/src/my_node`.
+2.  **Build** using `colcon build` in the `rusty_rover_ws` root.
+3.  **Source** the `install/setup.bash`.
+4.  **Run** using `ros2 run my_new_feature my_executable`.
+
+---
+
+## ⏭️ Next Steps
+
+Now that you understand where the folders are and how to add a new package, you probably want to know **what code to actually write** inside that `main.rs` file.
+
+👉 **Ready to write code?** Go to the [**Pro Tutorial 👑**](https://github.com/Botronics-be/RustyRover/wiki/Pros) to learn how to write Publishers, Subscribers, and Services in Rust!
