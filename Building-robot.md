@@ -49,6 +49,10 @@ Wiring can be done by using the appropriate pins of the driver (!!! Pay attentio
 * SCL: Brown
 * SDA: Blue
 
+<img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/5b7e96c7-3008-4f57-b573-3533ecd1e2ab.jpeg" 
+     width="400" 
+     style="transform:rotate(90deg);">
+
 <img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/98680f7a-64af-4daf-b20c-c335da568923.jpeg" 
      width="400" 
      style="transform:rotate(90deg);">
