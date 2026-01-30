@@ -110,4 +110,5 @@ sudo apt upgrade -y
 ---
 
 ## What next?
-Now that you have your raspberry pi configured, if you don't already know the basics of ROS 2, you should follow the tutorials from the documentation to get the requirements to understand the RustyRover project (https://docs.ros.org/en/kilted/Tutorials.html)
+Now that you have your raspberry pi configured, if you don't already know the basics of ROS 2, you should follow the tutorials from the documentation to get the requirements to understand the RustyRover project. 
+https://docs.ros.org/en/kilted/Tutorials.html
