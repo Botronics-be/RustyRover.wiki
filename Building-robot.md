@@ -22,4 +22,5 @@ Next, solder the motor driver's power input terminals to the USB cable, which wi
 
 Mount the motor drive inside the chassis using M2 screws:
 
-https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/cd70977a-22ae-478a-9025-cdf8ae6d8919.jpeg
+![alt](https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/cd70977a-22ae-478a-9025-cdf8ae6d8919.jpeg)
+
