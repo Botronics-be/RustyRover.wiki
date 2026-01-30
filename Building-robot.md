@@ -69,7 +69,7 @@ FINAL STEP !!! You can now mount the camera and the camera mount using M2 screws
 
 
 <img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/Image_20260130_170734_695.jpeg" 
-     width="400" 
+     width="600" 
      style="transform:rotate(90deg);">
 
 
