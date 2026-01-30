@@ -100,6 +100,24 @@ As the creation was covered in the previous section, just use
 self.node.my_publisher.publish(String {data: "Hi".to_string()});
 ```
 
+To create a subscriber do :
+
+```rust
+    let data = Arc::new(Mutex::new(String::new()));
+
+    let data_for_subscriber = data.clone();
+        
+    let _status_subscriber = node.create_subscription::<String, _>(
+        "/topic_name",
+        move |msg: String| {
+            // This callback runs on the ROS thread
+            if let Ok(mut guard) = data_for_subscriber.lock() {
+                *guard = msg.data;
+            }
+        }
+    )?;
+```
+
 ## :phone: Service client/server
 
 **TODO**
