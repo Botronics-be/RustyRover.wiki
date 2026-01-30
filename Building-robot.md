@@ -52,11 +52,18 @@ Wiring can be done by using the appropriate pins of the driver (!!! Pay attentio
 <img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/5b7e96c7-3008-4f57-b573-3533ecd1e2ab.jpeg" 
      width="400" 
      style="transform:rotate(90deg);">
-
 <img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/98680f7a-64af-4daf-b20c-c335da568923.jpeg" 
      width="400" 
      style="transform:rotate(90deg);">
 
+The Raspberry can now be mounted on the upper part using M2 screws. Additionnal the wiring to the motor driver can be done (following the color convention described above):
+
+<img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/49828aff-6e17-4e9f-acef-44f1c3ebb38a.jpeg" 
+     width="400" 
+     style="transform:rotate(90deg);">
+<img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/4ae35aba-dc82-4967-8eec-0e51218050b8.jpeg" 
+     width="400" 
+     style="transform:rotate(90deg);">
 
 
 
