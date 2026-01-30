@@ -14,7 +14,9 @@ Would you like to build your first diff drive rover running mainly built in Rust
 The project is built to be understandable for beginners and still be interesting for more experienced people.
 This repository is divided in three separate folders, each having a different purpose.
 
-:exclamation: **Disclaimer**: as of right now, none of the contributor of this repo is experienced with rust programming, don't take those nodes as a masterpiece, but take it as it is, and feel free to contribute if you found better ways to build rclrs code :exclamation: 
+> [!WARNING]
+> :exclamation: **Disclaimer**: as of right now, none of the contributor of this repo is experienced with rust programming, don't take those nodes as a masterpiece, but take it as it is, and feel free to contribute if you found better ways to build rclrs code :exclamation:
+ 
 
 * ### Ratatui remote control :rat: 
 
