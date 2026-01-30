@@ -11,28 +11,8 @@
 | **Battery** | 1 | $15.99 | [Amazon](https://www.amazon.com/INIU-Portable-Charger-10500mAh-Charging/dp/B08K7GHZ3V/ref=sr_1_3?crid=I4RRDHVXP4AH&dib=eyJ2IjoiMSJ9.bCVw2XyMNhmD4HUTAeLEHlgbOitlVpB35ITB1NE4CSQtcdprafd2B_Wlxg0rGVf8HruKeuIkZ6-1r4gVh4qTs4FjeM_FnUY2mzEdt8AE9tIWwOFLYpvh6iDnEYBNzTKk2Tuefy5EqBtMrwArEX-XTmkfoC4c9cgK31wvQhBRm6EeVBsnQ9NJLEzQKxa5X85Ouun_MeXv1sJ10RjbhP46akAw9JlIcX3rXiHjzhX5qxY.2QG6c7F-7u2m0BEJpj-_JgDOCYJOHxdPRQgHfH3aW2Y&dib_tag=se&keywords=5V%2F3A%2Bpowerbank&qid=1769762808&sprefix=5v%2F3a%2Bpowerbank%2Caps%2C219&sr=8-3&th=1) | 2x 5V/3A output, 10,000mAh |
 | **USB cable pack** | 1 | $7.99 | [Amazon](https://www.amazon.com/UGREEN-Charger-Compatible-Samsung-Nintendo/dp/B07PFHB3R4/ref=sr_1_3?crid=3R1H83MFSWW55&dib=eyJ2IjoiMSJ9._E-jXpKTvzovxUV6cHBX7O1XIQSCPmzGsuxaEjJ9N5_uS9fKR88B7S-gbe7TdHZLgWFxOMBrfb72fhbVxfgDtls4i8z9zpJ0TsK6MJhHrlQr1oKBT5R48lJzs9up76dhtT05V5gClqcPgOSlAPqna0EOmr46REmJIAnIdiJWWi-uwftXfm77FfxbWbOdseCS7uWMbbrfKds94an5M-TKZEuWA43v8v-zqR7MgxQszno.SNkoOi9ZFFJUVi87kzfKsFD4hbNo6nfqAVLxyKtXysQ&dib_tag=se&keywords=usb%2Bbent%2Bcable&qid=1769762947&sprefix=usb%2Bben%2Bcable%2Caps%2C195&sr=8-3&th=1) | Type A to c, right angle |
 | **RPI camera V2** | 1 | $7.99 | [camera](https://www.kiwi-electronics.com/en/raspberry-pi-camera-accessories-133/raspberry-pi-camera-module-2-8mp-2359?_gl=1*ngxc3s*_up*MQ..*_gs*MQ..&gclid=Cj0KCQiAyvHLBhDlARIsAHxl6xpEfCheWaA_hTurpwcziy4sDytvdyOEvuFFHf2groX2OdVU8nXDVJUaArv_EALw_wcB&gbraid=0AAAAADuMvucZ4gWoGgseoiD7AQo-fUPTq) | Type A to c, right angle |
+| **Wheels** | 1 | $5.00 | [Adafruit](https://www.adafruit.com/product/3757) | 60mm diameter |
 | **Chassis** | 1 | -- | [chassis.stl](https://github.com/Botronics-be/RustyRover/blob/main/.wiki/stl/chassis%20raspi.stl) | Download and 3D print |
 | **Caster wheel** | 1 | -- | [caster_shroud](https://github.com/Botronics-be/RustyRover/blob/main/.wiki/stl/caster_shroud_60mm.stl) [caster_base](https://github.com/Botronics-be/RustyRover/blob/main/.wiki/stl/caster_base_60mm.stl) | Download and 3D print |
 | **Camera Mount** | 1 | -- | [camera_mount](https://github.com/Botronics-be/RustyRover/blob/main/.wiki/stl/camera_mount.stl) | Download and 3D print |
 
----
-
-### Camera Options
-> [!TIP]
-> Select **one** of the options below based on your specific sensor and field of view requirements.
-
-#### Option 1: Leopard Imaging Camera (Default)
-| Part | Quantity | Cost | URL | Notes |
-| :--- | :---: | :---: | :--- | :--- |
-| **Camera** | 1 | $29.00 | Leopard Imaging | LI-IMX219-MIPI-FF-NANO-H145 |
-
-#### Option 2: IMX219-160 Camera
-| Part | Quantity | Cost | URL | Notes |
-| :--- | :---: | :---: | :--- | :--- |
-| **Camera** | 1 | $29.90 | Amazon | IMX219-160 Camera |
-
-#### Option 3: RPi Camera V2 + Lens Attachment
-| Part | Quantity | Cost | URL | Notes |
-| :--- | :---: | :---: | :--- | :--- |
-| **Camera** | 1 | $23.90 | Amazon, Adafruit | Raspberry Pi Camera V2 |
-| **Lens Attachment** | 1 | $18.99 | Amazon(1), eBay | 160-degree FoV |
