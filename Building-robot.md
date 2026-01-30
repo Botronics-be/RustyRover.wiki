@@ -65,8 +65,12 @@ The Raspberry can now be mounted on the upper part using M2 screws. Additionnal 
      width="400" 
      style="transform:rotate(90deg);">
 
-FINAL STEP !!! You can now mount the camera and the camera mount using M2 screws again:
+FINAL STEP !!! You can now mount the camera and the camera mount using M2 screws. Wire everything by making sure first that the driver shares its GND with raspberry's GND (white cable): 
 
+
+<img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/Image_20260130_170734_695.jpeg" 
+     width="400" 
+     style="transform:rotate(90deg);">
 
 
 
