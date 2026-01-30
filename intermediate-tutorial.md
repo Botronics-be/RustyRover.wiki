@@ -127,4 +127,4 @@ When extending RustyRover, your loop will look like this:
 
 Now that you understand where the folders are and how to add a new package, you probably want to know **what code to actually write** inside that `main.rs` file.
 
-👉 **Ready to write code?** Go to the [**Pro Tutorial 👑**](https://github.com/Botronics-be/RustyRover/wiki/Pros) to learn how to write Publishers, Subscribers, and Services in Rust!
+👉 **Ready to write code?** Go to the [**Pro Tutorial 👑**](https://github.com/Botronics-be/RustyRover/wiki/rclrs-tutorial) to learn how to write Publishers, Subscribers, and Services in Rust!
