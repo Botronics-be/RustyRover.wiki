@@ -90,4 +90,4 @@ You can test image topics using ROS 2 tools (rqt_image_view, ros2 topic list, et
 
 Continue with the RustyRover tutorials to connect the camera to services and actions
 
-Your robot can see now: nice work! 👀🤖
+Your robot can see now: nice work!
