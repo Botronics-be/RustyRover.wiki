@@ -64,20 +64,23 @@ Tires are directly mounted on the shaft of the motors, you can use **TODO** scre
 
 ## Wiring
 
-Wiring can be done by using the appropriate pins of the driver (!!! Pay attention to the orientation of the driver and the wiring to the motors, if your motors are turning backward. The issue might be there.)
+Connect the motor driver to your Raspberry Pi using the pinout below. 
 
-* Purple: 3.3V
-* White: GND
-* SCL: Brown
-* SDA: Blue
+> [!TIP]
+> **Motor Direction:** If your robot moves backward or turns the wrong way during testing, simply swap the two wires of the affected motor at the screw terminals to reverse its direction.
 
-<img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/5b7e96c7-3008-4f57-b573-3533ecd1e2ab.jpeg" 
-     width="400" 
-     style="transform:rotate(90deg);">
-<img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/98680f7a-64af-4daf-b20c-c335da568923.jpeg" 
-     width="400" 
-     style="transform:rotate(90deg);">
+### Logic Pinout
+| Signal | Color | Connection |
+| :--- | :--- | :--- |
+| **VCC** | Purple | 3.3V Power |
+| **GND** | White | Ground |
+| **SCL** | Brown | I2C Clock |
+| **SDA** | Blue | I2C Data |
 
+### Wiring Reference Images
+<img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/5b7e96c7-3008-4f57-b573-3533ecd1e2ab.jpeg?raw=true" width="400" style="transform:rotate(90deg);">
+
+<img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/98680f7a-64af-4daf-b20c-c335da568923.jpeg?raw=true" width="400" style="transform:rotate(90deg);">
 The Raspberry can now be mounted on the upper part using M2 screws. Additionnal the wiring to the motor driver can be done (following the color convention described above):
 
 <img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/49828aff-6e17-4e9f-acef-44f1c3ebb38a.jpeg" 
