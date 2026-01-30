@@ -20,6 +20,7 @@ Next, solder the motor driver's power input terminals to the USB cable, which wi
      width="400" 
      style="transform:rotate(90deg);">
 
+## Wheels
 
 Next step will be to mount the caster wheel using M2 screws again. Motors can be mounted using  **TO DO**
 
