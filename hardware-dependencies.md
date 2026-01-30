@@ -14,7 +14,8 @@ Open a terminal on your Raspberry Pi and install the camera and video tools:
 sudo apt install libraspberrypi-bin v4l-utils ros-kilted-v4l2-camera
 sudo apt install ros-kilted-image-transport-plugins
 ```
-📦 What these packages do
+### 📦 What these packages do:
+
 libraspberrypi-bin → Provides Raspberry Pi camera utilities
 
 v4l-utils → Tools for managing Video4Linux devices
