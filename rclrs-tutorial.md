@@ -1,6 +1,6 @@
 # :fire: :muscle: Pros
 
-So you're already a ROS2 pro, alright ? You just came here to learn a bit about ros2-rust ? Ok ... No problem, let's show you how to create every basic tools you need to create nodes in ros2-rust
+So, there you are, you're already a ROS2 pro, alright ? You just came here to learn a bit about ros2-rust ? Ok ... No problem, let's show you how to create every basic tools you need to create nodes in ros2-rust
 
 > [!WARNING]
 > This is not the official documentation, check [here](https://github.com/ros2-rust/ros2_rust/blob/main/docs/writing-your-first-rclrs-node.md) for basic ros2 rust tutorials. More examples, supported by the creators of rclrs, are available [here](https://github.com/ros2-rust/examples)
@@ -98,4 +98,165 @@ As the creation was covered in the previous section, just use
 
 ```rust
 self.node.my_publisher.publish(String {data: "Hi".to_string()});
+```
+
+## :phone: Service client/server
+
+**TODO**
+
+## Action server/client
+
+Let's take the classic Fibonacci example from the ros2 doc. 
+
+### Action Server
+
+First create your node and the action server calling the action server handler.
+
+```rust
+fn main() -> Result<(), Error> {
+    let context = Context::default_from_env()?;
+    let mut executor = context.create_basic_executor();
+
+    let node = executor.create_node("action_server")?;
+    log_info!(node.logger(), "Action server node starting ...");
+
+    let action_node = node.clone();
+    let _action = node.create_action_server(
+    &"action_name",
+    move |handle| {
+        fibonacci_action(action_node.clone(), handle)
+    }).unwrap();
+
+    executor.spin(SpinOptions::default()).first_error()?;
+    Ok(())
+}
+```
+
+Then, let's implement this fibonacci_action handler, first let's check that the goal is well formatted:
+
+```rust
+async fn fibonacci_action(node: Node, handle: RequestedGoal<Fibonacci>) -> TerminatedGoal {
+    let goal_order = handle.goal().order;
+    log_info!(node.logger(), "Received goal with order: {} from client", goal_order);
+
+    if goal_order < 0 {
+        log_error!(node.logger(), "Rejecting goal, can't compute Fibonacci sequence of negative number");
+        return handle.reject(); 
+    }
+    ...
+```
+
+If it is ok, then let's initialize our result and the feedback sequence, notify the acceptance of the goal and start the execution of the action.
+
+```rust
+    ...
+    let mut result = Fibonacci_Result::default();
+    let mut sequence = Vec::new();
+
+    let executing = match handle.accept().begin() {
+        BeginAcceptedGoal::Execute(executing) => executing,
+        BeginAcceptedGoal::Cancel(cancelling) => {
+            return cancelling.cancelled_with(result);
+        }
+    };
+    ...
+```
+
+We will use two threads for this action. The first one is the one actually executing the process, the second one is giving the feedback and listening for cancel request from the client. In order to join the two, we instanciate an `unbounded_channel()`, basically a stream of data.
+
+```
+    let (sender, mut receiver) = unbounded_channel();
+
+    // Execution thread computing the actual Fibonacci sequence
+    std::thread::spawn(move || {
+        let mut previous = 0;
+        let mut current = 1;
+
+        for _ in 0..goal_order {
+            if let Err(_) = sender.send(current) {
+                return;
+            }
+
+            let next = previous + current;
+            previous = current;
+            current = next;
+            std::thread::sleep(Duration::from_secs(1));
+        }
+    });
+
+    // Consuming the successive results comming from the execution thread
+    loop {
+        match executing.unless_cancel_requested(receiver.recv()).await {
+            Ok(Some(next)) => {
+                // Still executing, push the current result as feedback
+                sequence.push(next);
+                executing.publish_feedback(Fibonacci_Feedback {
+                    sequence: sequence.clone(),
+                });
+            }
+            Ok(None) => {
+                // The end of the sequence is reached, return result
+                log_info!(node.logger(), "Sequence end reached, action succeeded");
+                result.sequence = sequence;
+                return executing.succeeded_with(result);
+            }
+            Err(_) => {
+                // Cancel received, end the current execution
+                log_warn!(node.logger(), "Goal cancelled");
+                let cancelling = executing.begin_cancelling();
+                result.sequence = sequence;
+                return cancelling.cancelled_with(result);
+            }
+        }
+    }
+}
+```
+
+And that's it for the action server
+
+### Action client
+
+If you're a real pro, this should be easy to understand :stuck_out_tongue_closed_eyes: 
+
+```rust
+fn main() -> Result<(), Error> {
+    let context = Context::default_from_env()?;
+    let mut executor = context.create_basic_executor();
+
+    let node = executor.create_node("action_client")?;
+    log_info!(node.logger(), "Action client node starting ...");
+
+    let client = node
+        .create_action_client::<Fibonacci>(&"action_name")
+        .unwrap();
+
+    log_info!(node.logger(), "Wait for action server ..."); // Completly arbitrary
+    std::thread::sleep(Duration::from_secs(1));
+
+    let request = client.request_goal(Fibonacci_Goal { order: 10 });
+
+    let promise = executor.commands().run(async move {
+        let mut goal_client_stream = request.await.unwrap().stream();
+        while let Some(event) = goal_client_stream.next().await {
+            match event {
+                GoalEvent::Feedback(feedback) => {
+                    log_info!(node.logger(), "Received feedback: {}", feedback.sequence.last().unwrap());
+                }
+                GoalEvent::Result((status, result)) => {
+                    match status {
+                        GoalStatusCode::Succeeded =>{log_info!(node.logger(), "Goal succeeded, complete result {:?}", result.sequence)}
+                        GoalStatusCode::Cancelled =>{log_info!(node.logger(), "Goal canceled before end, result {:?}", result.sequence)}
+                        _ => {},
+                    }
+                    
+                    return;
+                }
+                _ => {},
+            }
+        }
+    });
+
+    executor.spin(SpinOptions::default().until_promise_resolved(promise));
+    Ok(())
+}
 ```
