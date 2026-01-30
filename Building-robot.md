@@ -42,6 +42,12 @@ Motors can be mounted using the appropriate screws. (** TO DO WHICH SCREW **)
      width="400" 
      style="transform:rotate(90deg);">
 
+Tires are directly mounted on the shaft of the motors, you can use **TODO** screws:
+
+<img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/8b01ea1a-3e70-41cc-afd1-488433bd9673.jpeg" 
+     width="400" 
+     style="transform:rotate(90deg);">
+
 Wiring can be done by using the appropriate pins of the driver (!!! Pay attention to the orientation of the driver and the wiring to the motors, if your motors are turning backward. The issue might be there.)
 
 * Purple: 3.3V
@@ -64,6 +70,10 @@ The Raspberry can now be mounted on the upper part using M2 screws. Additionnal 
 <img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/4ae35aba-dc82-4967-8eec-0e51218050b8.jpeg" 
      width="400" 
      style="transform:rotate(90deg);">
+
+FINAL STEP !!! You can now mount the camera and the camera mount using M2 screws again:
+
+
 
 
 
