@@ -44,8 +44,6 @@ The project can be built using two laptops (one for the remote and one for the s
 
 :gear: [Installing the hardware dependencies](https://github.com/Botronics-be/RustyRover/wiki/hardware-dependencies)
 
-:gear: [Organisation and building of rusty rover workspace](https://github.com/Botronics-be/RustyRover/wiki/organisation-and-building-of-rusty-rover-workspace)
-
 # Tutorials :mag:
 
 This tutorial is divided to match your knowledge in robotics and software. The beginner's tutorial will take you through all the steps from the raspberry setup to the installation of Pixi. The intermediate tutorial will show explain how this project is organized and how to extend it. The pro :fire: tutorial will just show how to use the main rclrs tools.
