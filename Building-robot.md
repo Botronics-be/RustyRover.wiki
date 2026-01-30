@@ -24,4 +24,36 @@ Next, solder the motor driver's power input terminals to the USB cable, which wi
      style="transform:rotate(90deg);">
 
 
+Next step will be to mount the caster wheel using M2 screws again. Motors can be mounted using  **TO DO**
+
+<img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/5ae3a3ed-1933-49aa-aa11-fff2a2825a82.jpeg" 
+     width="400" 
+     style="transform:rotate(90deg);">
+<img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/5fedf3f4-c578-4cdf-afd2-c155002af818.jpeg" 
+     width="400" 
+     style="transform:rotate(90deg);">
+
+Motors can be mounted using the appropriate screws. (** TO DO WHICH SCREW **)
+
+<img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/ba225ebd-7c57-4770-9037-b305f8fbf749.jpeg" 
+     width="400" 
+     style="transform:rotate(90deg);">
+<img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/557df409-f983-47a4-80e4-2c36dcfd46d7.jpeg" 
+     width="400" 
+     style="transform:rotate(90deg);">
+
+Wiring can be done by using the appropriate pins of the driver 
+* Purple: 3.3V
+* White: GND
+* SCL: Brown
+* SDA: Blue
+
+<img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/98680f7a-64af-4daf-b20c-c335da568923.jpeg" 
+     width="400" 
+     style="transform:rotate(90deg);">
+
+
+
+
+
 
