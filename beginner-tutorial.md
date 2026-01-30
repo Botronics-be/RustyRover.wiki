@@ -69,7 +69,7 @@ We recommend using the **Raspberry Pi Imager** tool to prepare your SD card.
 
 ---
 
-### ⚙️ Set Advanced Options (Optional but Helpful)
+### ⚙️ Set Advanced Options
 
 In the imager, open **Advanced options** (gear icon) and:
 
