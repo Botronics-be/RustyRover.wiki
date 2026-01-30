@@ -42,6 +42,8 @@ The project can be built using two laptops (one for the remote and one for the s
 
 :gear: [Installing rclrs](https://github.com/Botronics-be/RustyRover/wiki/Installing-rclrs)
 
+:gear: [Installing the hardware dependencies](https://github.com/Botronics-be/RustyRover/wiki/hardware-dependencies)
+
 :gear: [Organisation and building of rusty rover workspace](https://github.com/Botronics-be/RustyRover/wiki/organisation-and-building-of-rusty-rover-workspace)
 
 # Tutorials :mag:
