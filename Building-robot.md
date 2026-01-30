@@ -11,7 +11,22 @@ First solder the motor pins as shown in the photos below:
      width="400" 
      style="transform:rotate(90deg);">
 
-Next, solder the motor driver's power input terminals to the USB cable, which will serve as the lead to your power bank. You can screw it to the chassis aftwerard using M2 screws.
+### 🔌 Power Supply Connection
+
+Next, you need to prepare the USB power lead to connect your power bank to the motor driver.
+
+1. **Prepare the USB Cable** Strip a standard USB cable to reveal the **Red (Positive)** and **Black (Negative)** wires. You can safely snip off the green and white data wires as they are not needed for power.
+
+2. **Tin the Wires** For a reliable connection, lightly solder (tin) the exposed ends of the red and black wires. This prevents fraying and ensures a solid contact inside the screw terminals.
+
+3. **Connect to the Motor Driver** * Insert the **Red wire** into the terminal marked **+** (Positive voltage).
+   * Insert the **Black wire** into the terminal marked **-** (Ground/GND).
+   * Tighten the terminal screws firmly to ensure the wires remain secure during robot movement.
+
+4. **Secure the Board** Once the wiring is complete, mount the driver board to the chassis using **M2 screws**.
+
+> [!WARNING]
+> **Polarity Check:** Double-check that Red is in `+` and Black is in `-`. Reversing these can permanently damage your motor driver and your Raspberry Pi.
 
 <img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/09d126e3-185e-48c8-9fc9-45cb60149348.jpeg" 
      width="400" 
