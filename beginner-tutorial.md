@@ -28,7 +28,7 @@ Before you begin, make sure you have:
 - Internet connection (Wi-Fi or Ethernet)
 - A USB-C power supply for the Pi
 
-If you want to run the full robot (not just simulation), make sure your hardware is assembled as per the RustyRover Hardware page.
+If you want to run the full robot (not just simulation), make sure your hardware is assembled as per the RustyRover Hardware page (https://github.com/Botronics-be/RustyRover/wiki#hardware-hammer).
 
 ---
 
@@ -105,5 +105,5 @@ Open a terminal on the Pi and run:
 ```bash
 sudo apt update
 sudo apt upgrade -y
-
+```
 
