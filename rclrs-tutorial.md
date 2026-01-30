@@ -13,7 +13,7 @@ So you're already a ROS2 pro, alright ? You just came here to learn a bit about 
 4) How to create a service
 5) How to create an action
 
-## Creating a ros2-rust package
+## :package: Creating a ros2-rust package
 
 Easy as can be, once you've installed [ros2-rust](https://github.com/Botronics-be/RustyRover/wiki/Installing-rclrs), you will need some dependencies to be able to build ros2-rust packages. Add `colcon-cargo` and `colcon-ros-cargo`:
 
@@ -43,17 +43,51 @@ If you want to build the package using colcon, create a `package.xml` file and w
 
 ```xml
 <package format="3">
-  <name>republisher_node</name>
+  <name>${ROS2RUST_PACKAGE_NAME}</name>
   <version>0.0.0</version>
   <description>TODO: Package description</description>
   <maintainer email="user@todo.todo">user</maintainer>
   <license>TODO: License declaration</license>
 
   <depend>rclrs</depend>
-  <depend>std_msgs</depend>
 
   <export>
     <build_type>ament_cargo</build_type>
   </export>
 </package>
 ```
+
+## :robot: Creating a ros2 rust node
+
+> [!WARNING]
+> This might not be the best way to do it, but that's the one we use
+
+Add these to your main function:
+
+```rust
+    let context = Context::default_from_env()?;
+    let mut executor = context.create_basic_executor();
+    let node = executor.create_node("my_node_name")?;
+    log_info!(node.logger(), "My node starting ...");
+```
+
+What we advise, as ros2 rust isn't an OOP language, is to create a structure with a `Arc<Mutex<>>` reference to your node. This will allow you to create a code that is as close as can be to an OOP structured ros2 node. This may not be the most efficient nor performant way to do it though:
+
+```rust
+struct myNode {
+    node: Node,
+    my_attribute: String,
+    my_publisher: Publisher<String>,
+}
+
+impl RosBridge {
+    fn new(node: &Node) -> Result<Self, RclrsError> {
+        Ok(Self {
+            node: node.clone(),
+            my_publisher: node.create_publisher::<String>("topic_name")?,
+            status: "STATUS".to_string(),
+        })
+    }
+```
+
+:exclamation: Don't forget to add every pub/sub and other clients to the structure, or they will be directly distroyed by rust.
