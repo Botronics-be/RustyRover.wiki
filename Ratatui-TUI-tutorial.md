@@ -26,3 +26,4 @@ On the top left corner, the current status of the robot and the command being se
 * Use the **S** key to send a spin command :arrow_right_hook:
 * Use the **P** key to take a snapshot :camera: 
 * Use the **C** key to connect to the bluetooth server :calling: (this may take a minute) (don't hesitate to use an app like NRF connect to see if the server is up and running)
+* Use the **Q** key to exit the controller :stop_button: 
