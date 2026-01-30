@@ -91,3 +91,11 @@ impl RosBridge {
 ```
 
 :exclamation: Don't forget to add every pub/sub and other clients to the structure, or they will be directly distroyed by rust.
+
+## :envelope: Create a publisher/subscriber
+
+As the creation was covered in the previous section, just use 
+
+```rust
+self.node.my_publisher.publish(String {data: "Hi".to_string()});
+```
