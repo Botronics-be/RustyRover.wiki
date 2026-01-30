@@ -85,21 +85,42 @@ Connect the motor driver to your Raspberry Pi using the pinout below.
 <img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/5b7e96c7-3008-4f57-b573-3533ecd1e2ab.jpeg?raw=true" width="400" style="transform:rotate(90deg);">
 
 <img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/98680f7a-64af-4daf-b20c-c335da568923.jpeg?raw=true" width="400" style="transform:rotate(90deg);">
-The Raspberry can now be mounted on the upper part using M2 screws. Additionnal the wiring to the motor driver can be done (following the color convention described above):
-
-<img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/49828aff-6e17-4e9f-acef-44f1c3ebb38a.jpeg" 
-     width="400" 
-     style="transform:rotate(90deg);">
-<img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/4ae35aba-dc82-4967-8eec-0e51218050b8.jpeg" 
-     width="400" 
-     style="transform:rotate(90deg);">
-
-FINAL STEP !!! You can now mount the camera and the camera mount using M2 screws. Wire everything by making sure first that the driver shares its GND with raspberry's GND (white cable): 
 
 
-<img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/Image_20260130_170734_695.jpeg" 
-     width="800" 
-     style="transform:rotate(90deg);">
+## 🧠 Raspberry Pi & Logic Integration
+
+With the drivetrain complete, you can now mount the "brain" of the rover and finalize the logic wiring.
+
+### 1. Mounting the Raspberry Pi
+Secure the Raspberry Pi to the upper chassis plate.
+* **Hardware:** Use 4x **M2 screws**.
+* **Wiring:** Connect the logic wires from the motor driver to the Pi's GPIO pins following the color convention established in the [Logic & Motor Wiring](#-logic--motor-wiring) section.
+
+<img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/49828aff-6e17-4e9f-acef-44f1c3ebb38a.jpeg?raw=true" width="400" style="transform:rotate(90deg);">
+<img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/4ae35aba-dc82-4967-8eec-0e51218050b8.jpeg?raw=true" width="400" style="transform:rotate(90deg);">
+
+---
+
+## 📸 Final Assembly: Camera & Common Ground
+
+The final step is to give your rover "eyes" and ensure all electrical systems share a reference point.
+
+### 1. Camera Installation
+Mount the camera module into the 3D-printed camera mount using **M2 screws**. Secure the mount to the front of the chassis.
+
+### 2. The "Common Ground" Check
+Before powering on, verify your ground connection.
+* **Crucial:** Ensure the motor driver shares a **Common Ground** with the Raspberry Pi.
+* **Connection:** The **White cable (GND)** must be securely connected between the driver and a GND pin on the Raspberry Pi. Without this, I2C communication will fail.
+
+<img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/Image_20260130_170734_695.jpeg?raw=true" width="800" style="transform:rotate(90deg);">
+
+---
+
+## 🎉 Assembly Complete!
+Your **RustyRover** is now mechanically and electrically assembled. 
+
+**Next Step:** Head over to the **[Software Setup](link-to-your-page)** page to configure the I2C interface and run your first motor test!
 
 
 
