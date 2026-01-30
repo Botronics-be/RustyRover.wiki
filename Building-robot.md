@@ -13,3 +13,9 @@ First step would be to solder the motors to dupont cables.
 <img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/c08d68ee-d37e-4b33-8f20-a45f731180bc.jpeg" 
      width="400" 
      style="transform:rotate(90deg);">
+
+Next, solder the motor driver's power input terminals to the USB cable, which will serve as the lead to your power bank.
+
+<img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/09d126e3-185e-48c8-9fc9-45cb60149348.jpeg" 
+     width="400" 
+     style="transform:rotate(90deg);">
