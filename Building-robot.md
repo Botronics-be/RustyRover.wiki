@@ -42,7 +42,8 @@ Motors can be mounted using the appropriate screws. (** TO DO WHICH SCREW **)
      width="400" 
      style="transform:rotate(90deg);">
 
-Wiring can be done by using the appropriate pins of the driver 
+Wiring can be done by using the appropriate pins of the driver (!!! Pay attention to the orientation of the driver and the wiring to the motors, if your motors are turning backward. The issue might be there.)
+
 * Purple: 3.3V
 * White: GND
 * SCL: Brown
