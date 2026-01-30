@@ -48,10 +48,10 @@ The project can be built using two laptops (one for the remote and one for the s
 
 # Tutorials :mag:
 
-This tutorial is divided to match your knowledge in robotics and software. The beginner's tutorial will take you through all the steps from the raspberry setup to the installation of Pixi. The intermediate tutorial will show explain how this project is organized and how to extend it. The chad :fire: tutorial will just show how to use the main rclrs tools.
+This tutorial is divided to match your knowledge in robotics and software. The beginner's tutorial will take you through all the steps from the raspberry setup to the installation of Pixi. The intermediate tutorial will show explain how this project is organized and how to extend it. The pro :fire: tutorial will just show how to use the main rclrs tools.
 
 :baby: [I'm a complete beginner](https://github.com/Botronics-be/RustyRover/wiki/beginner-tutorial)
 
 :child: [I have some basic knowledge](https://github.com/Botronics-be/RustyRover/wiki/intermediate-tutorial)
 
-:crown: [I am a chad](https://github.com/Botronics-be/RustyRover/wiki/rclrs-tutorial)
+:crown: [I am a pro](https://github.com/Botronics-be/RustyRover/wiki/rclrs-tutorial)
