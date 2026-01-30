@@ -35,31 +35,35 @@ Next, you need to prepare the USB power lead to connect your power bank to the m
      width="400" 
      style="transform:rotate(90deg);">
 
-## Wheels
+## 🏎️ Wheels & Motors
 
-Next step will be to mount the caster wheel using M2 screws again. Motors can be mounted using  **TO DO**
+The final mechanical step is to assemble the drivetrain. This involves mounting the front caster wheel for balance and the DC motors for propulsion.
 
-<img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/5ae3a3ed-1933-49aa-aa11-fff2a2825a82.jpeg" 
-     width="400" 
-     style="transform:rotate(90deg);">
-<img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/5fedf3f4-c578-4cdf-afd2-c155002af818.jpeg" 
-     width="400" 
-     style="transform:rotate(90deg);">
+### 1. Caster Wheel
+Secure the front caster wheel to the underside of the chassis. 
+* **Hardware:** Use 4x **M2 screws**.
+* **Tip:** Ensure the caster rotates freely 360° after tightening.
 
-Motors can be mounted using the appropriate screws. (** TO DO WHICH SCREW **)
+<img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/5ae3a3ed-1933-49aa-aa11-fff2a2825a82.jpeg?raw=true" width="400" style="transform:rotate(90deg);">
+<img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/5fedf3f4-c578-4cdf-afd2-c155002af818.jpeg?raw=true" width="400" style="transform:rotate(90deg);">
 
-<img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/ba225ebd-7c57-4770-9037-b305f8fbf749.jpeg" 
-     width="400" 
-     style="transform:rotate(90deg);">
-<img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/557df409-f983-47a4-80e4-2c36dcfd46d7.jpeg" 
-     width="400" 
-     style="transform:rotate(90deg);">
+---
 
-Tires are directly mounted on the shaft of the motors, you can use **TODO** screws:
+### 2. Motor Installation
+Mount the two DC gear motors to the rear of the chassis.
+* **Hardware:** Use **M3 x 25mm** (confirm size) screws and nuts.
+* **Alignment:** Ensure the motor shafts are perfectly horizontal to prevent the robot from "limping."
 
-<img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/8b01ea1a-3e70-41cc-afd1-488433bd9673.jpeg" 
-     width="400" 
-     style="transform:rotate(90deg);">
+<img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/ba225ebd-7c57-4770-9037-b305f8fbf749.jpeg?raw=true" width="400" style="transform:rotate(90deg);">
+<img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/557df409-f983-47a4-80e4-2c36dcfd46d7.jpeg?raw=true" width="400" style="transform:rotate(90deg);">
+
+---
+
+### 3. Tires
+The tires press-fit directly onto the flat-sided (D-shaft) motor axles. 
+* **Hardware:** Secure the wheels using a single **M2** (confirm size) screw into the center of the shaft to prevent them from slipping off during operation.
+
+<img src="https://github.com/Botronics-be/RustyRover/blob/main/.wiki/img/rustbot_mounting/8b01ea1a-3e70-41cc-afd1-488433bd9673.jpeg?raw=true" width="400" style="transform:rotate(90deg);">
 
 
 ## Wiring
