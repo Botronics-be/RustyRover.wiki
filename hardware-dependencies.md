@@ -87,7 +87,7 @@ This node will publish camera images to ROS 2 topics that other RustyRover compo
 ## ✅ Next Steps
 Now that your camera is working:
 
-You can test image topics using ROS 2 tools (rqt_image_view, ros2 topic list, etc.)
+You can test image topics using ROS 2 tools (ros2 topic list, ros2 topic echo to check the validity of the data etc.)
 
 Continue with the RustyRover tutorials to connect the camera to services and actions
 
