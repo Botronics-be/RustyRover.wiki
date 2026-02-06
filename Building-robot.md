@@ -120,9 +120,6 @@ Before powering on, verify your ground connection.
 ## 🎉 Assembly Complete!
 Your **RustyRover** is now mechanically and electrically assembled. 
 
-**Next Step:** Head over to the **[Software Setup](link-to-your-page)** page to configure the I2C interface and run your first motor test!
-
-
 
 
 
